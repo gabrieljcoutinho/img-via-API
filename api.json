@@ -1,0 +1,8 @@
+{
+  "imagens": [
+    { "src": "./imgs/cuberpunkc2.png", "alt": "Imagem 1" },
+    { "src": "./imgs/cyberpunk.png", "alt": "Imagem 2" },
+    { "src": "./imgs/cyberpunk3.png", "alt": "Imagem 3" }
+  ]
+
+}
